@@ -1,0 +1,14 @@
+{
+  "name": "projects",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "jane": "cd Agents && node Jane/main.js",
+    "xavier": "cd Agents && node Xavier/main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
